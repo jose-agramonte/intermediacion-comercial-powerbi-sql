@@ -22,7 +22,7 @@ Para optimizar el rendimiento y mantener la limpieza en Power BI, se resolvieron
 ---
 
 ## Dashboard Principal
-Visualización interactiva de los principales indicadores de abastecimiento (**170 pedidos de compra**) y recaudación (**S/. 371,75 mil en pagos de venta**), con segmentadores dinámicos por certificación, región y empresa:
+Visualización interactiva de los principales indicadores de abastecimiento (**170 pedidos de compra**) y recaudación (**S/. 371,75 mil en pagos de venta**), con un segmentador dinámico por certificación:
 
 ![Dashboard Principal](Imagenes/dashboard.png)
 
