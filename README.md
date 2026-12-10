@@ -1,4 +1,4 @@
-# Caso de Estudio: Central Café y Cacao — Intermediación Comercial (SQL Server + Power BI)
+# Caso de Estudio: Central Café y Cacao - Intermediación Comercial (SQL Server + Power BI)
 
 ## Descripción
 Caso de estudio desarrollado sobre una base de datos relacional que simula la operación de intermediación comercial de café y cacao en el Perú. El objetivo es analizar la concentración de proveedores (cooperativas), distribución geográfica, certificaciones de calidad y el comportamiento financiero de los pagos de venta para formular recomendaciones operativas y comerciales basadas en datos.
